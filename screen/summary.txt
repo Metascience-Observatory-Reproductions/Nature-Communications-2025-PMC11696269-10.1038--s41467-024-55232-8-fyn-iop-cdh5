@@ -1,0 +1,18 @@
+rngdetect screen --gpu --deep (all indexed generators and seeds), one run per column:
+AGE_Facility_Outflow-B6_A2-A52: 51 values, hits: none
+AGE_Facility_Outflow-Fyn_D2-D52: 51 values, hits: none
+AGE_IOP_IOP-B6_E2-E138: 137 values, hits: none
+AGE_IOP_IOP-B6_E44-E56: 13 values, hits: [('r_mt:uniform', 42, 5526, 13, 2)]
+AGE_IOP_IOP-B6_E71-E138: 68 values, hits: none
+AGE_IOP_IOP-Fyn_B2-B138: 137 values, hits: none
+Facility_B6_A2-A52: 51 values, hits: none
+Facility_Fyn_B2-B52: 51 values, hits: none
+Lec-CDH5_16mmHg: 96 values, hits: none
+Lec-CDH5_25mmHg: 96 values, hits: none
+Lec-CDH5_45mmHg: 96 values, hits: none
+pY418SFK-CDH5_16mmHg: 96 values, hits: none
+pY418SFK-CDH5_25mmHg: 96 values, hits: none
+pY418SFK-CDH5_45mmHg: 96 values, hits: none
+pY658CDH5-CDH5_16mmHg: 96 values, hits: none
+pY658CDH5-CDH5_25mmHg: 96 values, hits: none
+pY658CDH5-CDH5_45mmHg: 96 values, hits: none

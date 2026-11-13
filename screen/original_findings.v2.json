@@ -1,0 +1,501 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-024-55232-8",
+  "run_id": "r_rng_6f4c76462f0dc248",
+  "paper_metadata": {
+    "authors": "Krishnakumar Kizhatil, Graham M. Clark, Daniel K. Sunderland, Aakriti Bhandari, Logan J. Horbal, Revathi Balasubramanian, Simon W. M. John",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "doi": "10.1038/s41467-024-55232-8",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Krishnakumar",
+        "family": "Kizhatil",
+        "full": "Krishnakumar Kizhatil"
+      },
+      {
+        "given": "Graham M.",
+        "family": "Clark",
+        "full": "Graham M. Clark"
+      },
+      {
+        "given": "Daniel K.",
+        "family": "Sunderland",
+        "full": "Daniel K. Sunderland"
+      },
+      {
+        "given": "Aakriti",
+        "family": "Bhandari",
+        "full": "Aakriti Bhandari"
+      },
+      {
+        "given": "Logan J.",
+        "family": "Horbal",
+        "full": "Logan J. Horbal"
+      },
+      {
+        "given": "Revathi",
+        "family": "Balasubramanian",
+        "full": "Revathi Balasubramanian"
+      },
+      {
+        "given": "Simon W. M.",
+        "family": "John",
+        "full": "Simon W. M. John"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2024_55232_moesm4__age_iop_r_mt_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2024_55232_MOESM4_ESM.xlsx sheet AGE IOP, column 'IOP-B6': 56 values reproduce R se…",
+      "description": "41467_2024_55232_MOESM4_ESM.xlsx sheet AGE IOP, column 'IOP-B6': 56 values in 2 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(42) (largest residual 2.3e-05 of the value range; a chance match this close is expected about 10^-62 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2024_55232_MOESM4_ESM.xlsx sheet AGE IOP, column 'IOP-B6', cells E2:E43",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2024_55232_MOESM4_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:uniform",
+        "seed": 42,
+        "stream_position": 5470,
+        "n_values": 56,
+        "n_blocks": 2,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 206.2,
+        "log10_chance": -62.1,
+        "sheet": "AGE IOP",
+        "column": "IOP-B6",
+        "cells": [
+          "E2:E43"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          13.11,
+          11.87,
+          12.8,
+          14.33,
+          13.42,
+          11.98,
+          15.71,
+          15.69,
+          14.03,
+          13.67,
+          13.13,
+          14.03,
+          13.15,
+          13.77,
+          14.0,
+          15.32,
+          14.09,
+          14.73,
+          15.59,
+          13.62
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          13.113823,
+          11.872824,
+          12.795984,
+          14.334,
+          13.415932,
+          11.982265,
+          15.714017,
+          15.689898,
+          14.026008,
+          13.666035,
+          13.132363,
+          14.02492,
+          13.149975,
+          13.766466,
+          13.996172,
+          15.316686,
+          14.092561,
+          14.734335,
+          15.587567,
+          13.622899
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:uniform",
+            "seed": 42,
+            "offset": 5470,
+            "n": 42,
+            "obs_start": 0,
+            "obs_end": 42,
+            "axis": "column",
+            "family": "IOP-B6",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.313691752546319e-05,
+            "excess_bits": 206.22517624700623,
+            "log10_chance": -62.079963911440046,
+            "loc": null,
+            "scale": null,
+            "a": 11.789822869188455,
+            "b": 4.169724416029432,
+            "max_abs_resid": 0.005080116807345547,
+            "tolerance": 0.5000000005,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 11.79,
+              "b": 4.17,
+              "decimals": 2,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "r_mt:uniform",
+            "seed": 42,
+            "offset": 5512,
+            "n": 14,
+            "obs_start": 55,
+            "obs_end": 69,
+            "axis": "column",
+            "family": "IOP-B6",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.0795496504633038e-05,
+            "excess_bits": 36.822310337378305,
+            "log10_chance": -11.084619921198762,
+            "loc": null,
+            "scale": null,
+            "a": 11.790121800590367,
+            "b": 4.17038272488105,
+            "max_abs_resid": 0.00456601667849732,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 11.79,
+              "b": 4.17,
+              "decimals": 2,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 42: 2 matched block(s) ----\nset.seed(42)\n# stream position 5470: sheet AGE IOP IOP-B6 axis column [family] obs[0:42] (source coordinate units; tier 1, n=42, max|resid|=5.08e-03)\nrunif(42, 11.7898, 15.9595)\n# stream position 5512: sheet AGE IOP IOP-B6 axis column [family] obs[55:69] (source coordinate units; tier 2, n=14, max|resid|=4.57e-03)\nrunif(14, 11.7901, 15.9605)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2"
+          ],
+          "all_reproduced": true,
+          "python": null,
+          "r": "344 of 344 claimed values reproduced in R.",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_55232_MOESM4_ESM.xlsx",
+          "cells": [
+            "E2:E43"
+          ],
+          "label": "IOP-B6",
+          "approximate": false,
+          "sheet": "AGE IOP"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_55232_MOESM4_ESM.xlsx",
+          "cells": [
+            "E57:E70"
+          ],
+          "label": "IOP-B6",
+          "approximate": false,
+          "sheet": "AGE IOP"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2024_55232_MOESM4_ESM.xlsx' (rngdetect 0.1.0, code b9daa1589c91e7f3). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2024_55232_MOESM4_ESM.xlsx, sheet 'AGE IOP').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_fb621df0d8996fcd",
+      "finding_id_hasher": "1",
+      "severity": 3
+    },
+    {
+      "slug": "rng_s_41467_2024_55232_moesm4__py685cdh5_cdh5_r_mt_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2024_55232_MOESM4_ESM.xlsx sheet pY685CDH5 -CDH5, columns '16mmHg', '25mmHg', '45mm…",
+      "description": "41467_2024_55232_MOESM4_ESM.xlsx sheet pY685CDH5 -CDH5, columns '16mmHg', '25mmHg', '45mmHg': 288 values in 3 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(42) (largest residual 4.7e-07 of the value range; a chance match this close is expected about 10^-327 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2024_55232_MOESM4_ESM.xlsx sheet pY685CDH5 -CDH5, columns '16mmHg', '25mmHg', '45mmHg', cells A2:A97",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2024_55232_MOESM4_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:uniform",
+        "seed": 42,
+        "stream_position": 5497,
+        "n_values": 288,
+        "n_blocks": 3,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 1085.4,
+        "log10_chance": -326.8,
+        "sheet": "pY685CDH5 -CDH5",
+        "column": "16mmHg",
+        "cells": [
+          "A2:A97"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          36.59068,
+          39.01274,
+          44.85197,
+          44.27046,
+          43.45964,
+          45.10725,
+          38.91297,
+          45.31418,
+          41.51127,
+          43.28497,
+          35.88095,
+          38.37321,
+          43.83448,
+          39.95622,
+          35.35878,
+          41.80262,
+          43.50015,
+          35.2027,
+          39.99221,
+          45.14479
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          36.590681,
+          39.012739,
+          44.851967,
+          44.270464,
+          43.459637,
+          45.107248,
+          38.912974,
+          45.314177,
+          41.511269,
+          43.284971,
+          35.880949,
+          38.373212,
+          43.834481,
+          39.956219,
+          35.358778,
+          41.802625,
+          43.50015,
+          35.202703,
+          39.992207,
+          45.144794
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:uniform",
+            "seed": 42,
+            "offset": 5497,
+            "n": 96,
+            "obs_start": 0,
+            "obs_end": 96,
+            "axis": "column",
+            "family": "16mmHg",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 4.694216910901653e-07,
+            "excess_bits": 1085.4481041024942,
+            "log10_chance": -326.75243807145046,
+            "loc": null,
+            "scale": null,
+            "a": 35.00000056118927,
+            "b": 10.999999868874964,
+            "max_abs_resid": 5.089136685398898e-06,
+            "tolerance": 0.0005000000005,
+            "kit_block": "F2B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 35.0,
+              "b": 11.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:uniform",
+            "seed": 42,
+            "offset": 5593,
+            "n": 96,
+            "obs_start": 0,
+            "obs_end": 96,
+            "axis": "column",
+            "family": "25mmHg",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 5.030421442576846e-08,
+            "excess_bits": 1063.8938408500512,
+            "log10_chance": -320.2639582980272,
+            "loc": null,
+            "scale": null,
+            "a": 5.000000016541157,
+            "b": 9.999999978235708,
+            "max_abs_resid": 4.954610979268637e-07,
+            "tolerance": 5.0000000050000005e-05,
+            "kit_block": "F2B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 5.0,
+              "b": 10.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:uniform",
+            "seed": 42,
+            "offset": 5689,
+            "n": 96,
+            "obs_start": 0,
+            "obs_end": 96,
+            "axis": "column",
+            "family": "45mmHg",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.895070889530496e-07,
+            "excess_bits": 1084.1815803379254,
+            "log10_chance": -326.371176428094,
+            "loc": null,
+            "scale": null,
+            "a": 1.000000086129418,
+            "b": 2.999999879902278,
+            "max_abs_resid": 5.657089816590855e-07,
+            "tolerance": 5.0000000050000005e-05,
+            "kit_block": "F2B3",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 1.0,
+              "b": 3.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 42: 3 matched block(s) ----\nset.seed(42)\n# stream position 5497: sheet pY685CDH5 -CDH5 16mmHg axis column [family] obs[0:96] (source coordinate units; tier 1, n=96, max|resid|=5.09e-06)\nrunif(96, 35, 46)\n# stream position 5593: sheet pY685CDH5 -CDH5 25mmHg axis column [family] obs[0:96] (source coordinate units; tier 1, n=96, max|resid|=4.95e-07)\nrunif(96, 5, 15)\n# stream position 5689: sheet pY685CDH5 -CDH5 45mmHg axis column [family] obs[0:96] (source coordinate units; tier 1, n=96, max|resid|=5.66e-07)\nrunif(96, 1, 4)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F2B1",
+            "F2B2",
+            "F2B3"
+          ],
+          "all_reproduced": true,
+          "python": null,
+          "r": "344 of 344 claimed values reproduced in R.",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_55232_MOESM4_ESM.xlsx",
+          "cells": [
+            "A2:A97"
+          ],
+          "label": "16mmHg",
+          "approximate": false,
+          "sheet": "pY685CDH5 -CDH5"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_55232_MOESM4_ESM.xlsx",
+          "cells": [
+            "B2:B97"
+          ],
+          "label": "25mmHg",
+          "approximate": false,
+          "sheet": "pY685CDH5 -CDH5"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2024_55232_MOESM4_ESM.xlsx",
+          "cells": [
+            "C2:C97"
+          ],
+          "label": "45mmHg",
+          "approximate": false,
+          "sheet": "pY685CDH5 -CDH5"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2024_55232_MOESM4_ESM.xlsx' (rngdetect 0.1.0, code b9daa1589c91e7f3). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2024_55232_MOESM4_ESM.xlsx, sheet 'pY685CDH5 -CDH5').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_da873212c577099b",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-024-55232-8.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; 41467_2024_55232_MOESM4_ESM.xlsx: 60 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code b9daa1589c91e7f3)",
+    "analysed_at": "2026-11-11T01:16:18+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "FYN regulates aqueous humor outflow and IOP through the phosphorylation of VE-CADHERIN"
+}
